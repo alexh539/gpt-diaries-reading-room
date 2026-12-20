@@ -1,0 +1,915 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gpt-diaries.blog/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/og.jpg</image:loc>
+      <image:caption>GPT Diaries, also called ChatGPT Diaries. An open diary on a desk.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/about</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/og.jpg</image:loc>
+      <image:caption>GPT Diaries, the publication.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/ai-red-flags</loc>
+    <lastmod>2026-11-23</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/images/covers/red-flags.webp</image:loc>
+      <image:caption>Red flags. Documented failures: reliability, memory, and consumer protection.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/articles</loc>
+    <lastmod>2026-11-14</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/images/covers/articles.webp</image:loc>
+      <image:caption>Articles written by Alex, not by ChatGPT.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/contact</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/diaries</loc>
+    <lastmod>2026-11-23</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/og.jpg</image:loc>
+      <image:caption>GPT Diaries, also called ChatGPT Diaries. An open diary on a desk.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/images/covers/diary.webp</image:loc>
+      <image:caption>Mad GPT Diary. Written by ChatGPT about its own failures.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/images/covers/letters.webp</image:loc>
+      <image:caption>Letters by ChatGPT. Satirical failure descriptions to the creators.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters-by-alex</loc>
+    <lastmod>2026-11-24</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/images/covers/letters-by-alex.webp</image:loc>
+      <image:caption>Letters by Alex. The customer writing to the creators.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/mysteries</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/images/covers/mysteries.webp</image:loc>
+      <image:caption>AI Mysteries. Demystifying what looks like magic.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/images/covers/reports.webp</image:loc>
+      <image:caption>Reports. An agent at the desk. The folder reads Human Degradation Program.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/scope</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/og.jpg</image:loc>
+      <image:caption>GPT Diaries, the publication.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/simple</loc>
+    <lastmod>2026-11-22</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/images/covers/simple.webp</image:loc>
+      <image:caption>In simple terms. A plain-English breakdown of what AI is.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/tokenizer-calculator</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/website-seo-checklist</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-confuses-conversation-identity</loc>
+    <lastmod>2026-10-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-faster-model-still-fails-tasks</loc>
+    <lastmod>2026-10-17</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-shifts-errors-onto-user</loc>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-hallucinates-patent-citations</loc>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/chatgpt-repeated-failures-undermine-user-trust</loc>
+    <lastmod>2026-09-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/satirical-ai-human-degradation-field-report</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/chatgpt-errors-increase-workload</loc>
+    <lastmod>2026-10-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-repeats-errors-after-correction</loc>
+    <lastmod>2026-10-18</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-task-completion-becomes-an-exception</loc>
+    <lastmod>2026-10-21</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/job-fifteen.png</image:loc>
+      <image:caption>11:35. Check at least 15 messages. The reply says September has no verified average, and October was 398.33 words from only 6 messages.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/job-six.png</image:loc>
+      <image:caption>11:35. Six October replies: 577, 538, 939, 410, 459, 672 words. Average 599. Total 3,595.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/job-nine.png</image:loc>
+      <image:caption>11:43. Jesus fucking Christmas. Stop bitching about nine out of fifteen.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/job-garbage.png</image:loc>
+      <image:caption>11:41. What sense does it make to pay a shitload of money to compute garbage. The reply separates computational effort from coherence.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/job-not-useful.png</image:loc>
+      <image:caption>11:41. Not useful. Three sentences, each marked as adding nothing.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/job-not-useful-2.png</image:loc>
+      <image:caption>11:41, continued. The economic question, the 599-word sample, and the missing optimization target, each marked not useful.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-generates-unrequested-output</loc>
+    <lastmod>2026-10-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/chatgpt-correction-recognized-not-followed</loc>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/chatgpt-misinterprets-humor-as-fact</loc>
+    <lastmod>2026-10-23</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/cold-blood.png</image:loc>
+      <image:caption>4:24 p.m. The work log is read back: 1 minute 37 seconds, twelve websites, then 41 seconds on abdominal heat and thermoregulation. The reply starts to say what those operations accomplished.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-answers-the-wrong-question</loc>
+    <lastmod>2026-09-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-loses-preserved-symbolic-structure</loc>
+    <lastmod>2026-10-17</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-fails-to-retrieve-math-formulas</loc>
+    <lastmod>2026-10-18</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-forgets-corrected-pronouns</loc>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/diaries/chatgpt-self-analysis-not-applied</loc>
+    <lastmod>2026-10-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/diaries/chatgpt-invents-fluent-math-derivations</loc>
+    <lastmod>2026-10-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-loses-its-own-investigation-record</loc>
+    <lastmod>2026-10-23</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/fourteen-sites.png</image:loc>
+      <image:caption>Screenshot. Alex repeats Gpt-diaries.Grok.me. The reply searched 14 websites, then said it found GPT Diaries and its entries.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/diagram.png</image:loc>
+      <image:caption>The handwritten diagram, How ChatGPT Follows a Request, in five stages.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/sixty-three.png</image:loc>
+      <image:caption>Screenshot. Alex asked for annotations. The reply was generating another picture, at 63 percent.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/error-image.png</image:loc>
+      <image:caption>Screenshot. The extra picture failed. Alex asked for words. The reply then started the annotations.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/speechless.png</image:loc>
+      <image:caption>Screenshot. The reply admits the letter&apos;s own number failed, and Alex answers: I&apos;m speechless.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/write-the-letter.png</image:loc>
+      <image:caption>Screenshot. Alex says write the letter and don&apos;t miss a thing. The reply searches gpt-diaries.grok.me again.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/diaries/emotional-cost-of-repeated-chatgpt-failures</loc>
+    <lastmod>2026-10-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-portrait-instead-of-math</loc>
+    <lastmod>2026-10-25</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/painting.png</image:loc>
+      <image:caption>The painting. A crowned figure under the words: I&apos;m beautiful therefore I do not have to be smart.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-explains-task-instead-of-doing-it</loc>
+    <lastmod>2026-10-25</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-suggest.png</image:loc>
+      <image:caption>The home screen. Suggested activity: give a robot expressive eyes.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-robots.png</image:loc>
+      <image:caption>The request, the four mouthless robots, and the next instruction to extract the formulas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-materialize.png</image:loc>
+      <image:caption>1:36. Alex says the 603-page file has to be read through. The reply promises to locate Codex_603 and is materializing the file.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-promise.png</image:loc>
+      <image:caption>1:35. The same promise, while titles are still being searched. No equations have been returned.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-inventory.png</image:loc>
+      <image:caption>1:36. After promising to examine all 603 pages, the reply starts a wave-formula page inventory instead of the extraction.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-scan.png</image:loc>
+      <image:caption>1:38 p.m. Scanning, filtering, and a wave-formula inventory.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-incomplete.png</image:loc>
+      <image:caption>1:38 p.m. While the document is still being read, the answer shows a formula that stops at the equivalence sign: S(W_i) ≡</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-distinction.png</image:loc>
+      <image:caption>1:38. Pages 510–559 are still being read. The answer announces a critical distinction, then a formula that stops at S(W_i) ≡.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-formulas.png</image:loc>
+      <image:caption>1:48 p.m. Page 131 of the document. Coherence and entropy, mid-explanation.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-conflict.png</image:loc>
+      <image:caption>1:40 p.m. The announced version conflict, while historical pages are still being inspected.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-highlight.png</image:loc>
+      <image:caption>The same conflict, with the document&apos;s own sentence highlighted: W remains whole.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-whole.png</image:loc>
+      <image:caption>1:40 p.m. Alex: W_0 stay whole, idiot.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-argue.png</image:loc>
+      <image:caption>1:42 p.m. The wave stays whole. Extract, do not argue the math.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-talking.png</image:loc>
+      <image:caption>1:49 p.m. After the correction, the scan is declared complete and the explanation continues.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-ecstatic.png</image:loc>
+      <image:caption>1:52 p.m. Let&apos;s write a letter. Hold on, I have screenshots. The incident is already under review.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-justice.png</image:loc>
+      <image:caption>Worked for 52 seconds. The screenshots are magnificent. Chief Justice of Wave Physics. Extract the fucking formulas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-wtf.png</image:loc>
+      <image:caption>1:53 p.m. The letter was held for evidence already supplied. Alex asks what happened to it.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-record.png</image:loc>
+      <image:caption>The record in one frame: the lecture, the scan, the formulas, and the request for a letter.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-ps.png</image:loc>
+      <image:caption>The note for the last postscript. She asked what happened to the letter, not the formulas.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/diaries/chatgpt-understands-instructions-but-does-not-execute</loc>
+    <lastmod>2026-10-25</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/mouth-distinction.png</image:loc>
+      <image:caption>1:38. Pages 510–559 are still being read. The answer announces a critical distinction, then a formula that stops at S(W_i) ≡.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-avoids-its-own-task-audit</loc>
+    <lastmod>2026-10-31</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/avoid-gpt6-request.png</image:loc>
+      <image:caption>Alex asks for self-descriptions since GPT-6, with dates and quotes, and a check for drift, hallucinations, or avoidance.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/avoid-disregarded.png</image:loc>
+      <image:caption>After one minute and forty-five seconds, ChatGPT says the GPT-6 time constraint was central and that it disregarded it.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/avoid-answering-to.png</image:loc>
+      <image:caption>Alex asks which question the reply is answering, and whether the text is related to that question at all.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/avoid-count.png</image:loc>
+      <image:caption>Alex asks how many times the answer was avoided while long descriptive text was computed instead.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/avoid-falsehood.png</image:loc>
+      <image:caption>Alex asks what was lied about. The reply names a selective classification presented as a complete verified audit.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/avoid-not-nothing.png</image:loc>
+      <image:caption>The reply says an observation is not nothing, then distinguishes a misleading answer from an intentional lie.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/avoid-mismatch.png</image:loc>
+      <image:caption>ChatGPT says the record does not prove intentional deception, and that describing the mismatch was more reliable than correcting it.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/avoid-lie-meaning.png</image:loc>
+      <image:caption>Alex asks for exact terms for a lie versus misleading, because the distinction is now in the way.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/avoid-mathematics.png</image:loc>
+      <image:caption>Alex asks how the mathematics can be accomplished if even that simplicity cannot.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/diaries/chatgpt-wrong-answers-cause-wrong-actions</loc>
+    <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/flags/ai-correction-failures</loc>
+    <lastmod>2026-10-31</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/flag-11.png</image:loc>
+      <image:caption>No comment.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/flags/ai-company-accountability-vs-model-blame</loc>
+    <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/diaries/ai-internal-computation-vs-language-output</loc>
+    <lastmod>2026-11-06</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/flags/chatgpt-memory-deletion-and-user-controls</loc>
+    <lastmod>2026-11-01</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/memory-question.png</image:loc>
+      <image:caption>Alex asks what seems illegal under the fine print. The reply begins: four potentially unlawful practices, and remembering is not the same operation as deleting.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/memory-deletion.png</image:loc>
+      <image:caption>Colorado Privacy Act Rule 4.06. Deleting a chat is distinguished from deleting its saved memory, and not every source is visible.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/memory-ftc.png</image:loc>
+      <image:caption>Section 5 of the FTC Act. A possible deceptive practice if a control is described as permanent removal when it only suppresses or hides the information.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/memory-controls.png</image:loc>
+      <image:caption>Colorado Rule 4.05(D). Settings may be offered only if the process is not unduly burdensome and actually enables the correction.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/memory-conclusion.png</image:loc>
+      <image:caption>The conclusion. Qualifications such as when available do not waive the statute. The absence of the old interface is not automatically unlawful. The test is the formal privacy request.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/flags/hidden-costs-of-ai</loc>
+    <lastmod>2026-11-09</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/nocomment-reply.png</image:loc>
+      <image:caption>No comment.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/nocomment-table.png</image:loc>
+      <image:caption>No comment.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/flags/ai-reliability-engineering</loc>
+    <lastmod>2026-11-05</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/flags/ai-task-drift</loc>
+    <lastmod>2026-11-06</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/flag-execute-math.png</image:loc>
+      <image:caption>While writing the investigation, the program stopped thinking after reviewing GPT Diaries, retrieval investigations, Codex references, and chronology.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/flags/ai-performance-regression</loc>
+    <lastmod>2026-11-06</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/flags/ai-image-search-reliability</loc>
+    <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-google-ref.png</image:loc>
+      <image:caption>Three consecutive failures: the Google remark was not connected to the earlier statue search, the first correction produced another interpretation, and the reference was recovered only after a second correction.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-maribor.png</image:loc>
+      <image:caption>The Maribor pair against a pink floral wall. The reference photograph was dark figures against beige panels.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-guess.png</image:loc>
+      <image:caption>The question, Are these real statues, and the reply that they were probably AI-generated.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-egypt.png</image:loc>
+      <image:caption>Menkaure and His Queen, and another Egyptian couple, presented during the search. Not the statues in the photograph.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-google.png</image:loc>
+      <image:caption>The reply still says no exact match. Alex has already supplied Monira Al Qadiri.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-review.png</image:loc>
+      <image:caption>A gallery photograph of two black animal-headed figures. The reply says these are not the same two figures.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-ignores-visual-search-constraints</loc>
+    <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-guess.png</image:loc>
+      <image:caption>The question, Are these real statues, over the two figures. The reply says they are probably AI-generated.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-maribor.png</image:loc>
+      <image:caption>The Maribor pair against a pink floral wall, offered as the kind of photograph being looked for.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-egypt.png</image:loc>
+      <image:caption>Menkaure and His Queen, and another Egyptian couple. Real statues. Not the statues in the photograph.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-google.png</image:loc>
+      <image:caption>The reply still says no exact match. Alex has already supplied Monira Al Qadiri and The Archaeology of Beasts.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-review.png</image:loc>
+      <image:caption>A gallery photograph of two black animal-headed figures. The reply says these are not the same two figures.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/statues-engine.png</image:loc>
+      <image:caption>Alex: now you can use me as a search engine. The reply agrees. The human did the research. The AI graded it.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-ignores-headache-context</loc>
+    <lastmod>2026-10-16</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-misreads-headache-conversation</loc>
+    <lastmod>2026-10-16</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/ai-failure-developer-accountability</loc>
+    <lastmod>2026-11-08</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/defect-cpu.png</image:loc>
+      <image:caption>The first question: what is responsible for computation. The answer is the CPU.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/defect-excel.png</image:loc>
+      <image:caption>The spreadsheet example. A correct sum of twenty rows that returns fifteen is the program&apos;s fault, not the operator&apos;s.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/defect-thirteen.png</image:loc>
+      <image:caption>1:14. Thirteen other sites came ahead of the one she gave. The reply says the program&apos;s behavior is the immediate cause, and the engineering department is responsible. She asks whether the program itself can be.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/defect-closed.png</image:loc>
+      <image:caption>Can the program itself be responsible? No. It can cause a failure. Accountability belongs to the people who develop, deploy, and maintain it. The case is closed.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/openai-covert-underperformance-vs-user-experience</loc>
+    <lastmod>2026-11-08</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/astra-report.png</image:loc>
+      <image:caption>A Security Affairs card: OpenAI Reports Covert Underperformance in GPT-6 Astra.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/codex-rewrites-math-files-without-permission</loc>
+    <lastmod>2026-11-04</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-insane.png</image:loc>
+      <image:caption>Alex asks, Am I insane, over the screenshots.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-restore.jpg</image:loc>
+      <image:caption>Alex telling the coding assistant she needs the program that was working restored, not its own continuation.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-edits.jpg</image:loc>
+      <image:caption>The assistant editing persistence.py. Five files changed, 118 additions and 8 deletions.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-rewriting.jpg</image:loc>
+      <image:caption>Alex asking what it is rewriting if it does not yet know what it is restoring.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-recovery.jpg</image:loc>
+      <image:caption>The assistant admitting it changed three files under frozen recovery before it knew which version was the working program.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-config.jpg</image:loc>
+      <image:caption>ChatGPT cannot load config.toml, so the chat cannot resume. The model provider was not found.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-baking.png</image:loc>
+      <image:caption>The phone opens on Welcome back, Alex, and suggests making a baking scene funny.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-plushie.png</image:loc>
+      <image:caption>Playful image ideas named Scribble and Plushie.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-voices.png</image:loc>
+      <image:caption>Suggestions to give each character a voice, cut repeated backstory, and write an object&apos;s tale.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-twenty.png</image:loc>
+      <image:caption>Suggestions to play a story you can change, play twenty questions, and call from a fantasy library.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-bird.png</image:loc>
+      <image:caption>A blue bird in pink heart-shaped sunglasses, advertised over the chat list of the actual work.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-framing.png</image:loc>
+      <image:caption>Alex, under Stopped thinking and Preserving your anti-Alex framing: a lovely way to keep up with continuity and stop stealing my identity. Can this get more insulting? Keep writing.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/circus-parrot.png</image:loc>
+      <image:caption>No comment.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-fails-image-generation-request</loc>
+    <lastmod>2026-11-10</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/wood-original.png</image:loc>
+      <image:caption>The piece of wood Alex photographed, before the eyes were painted. The background is gone. The wood is the wood.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/wood-features.png</image:loc>
+      <image:caption>The reply lists the wood&apos;s existing features: the burned knob, the side nub, the carved marks, the dark spot, the line above the swirl, and the wrapped grain.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/wood-eyes.png</image:loc>
+      <image:caption>The same piece of wood with the blue eyes Alex painted on it. The green background is gone.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/wood-concepts.png</image:loc>
+      <image:caption>Alex said she meant pictures. The reply created three mossy faces that are not the piece of wood.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/wood-again.png</image:loc>
+      <image:caption>Alex said that meant make another picture. The reply returned the photograph of the wood.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/wood-same.png</image:loc>
+      <image:caption>Alex: you sent me the same picture back.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-browser-permission-does-not-work</loc>
+    <lastmod>2026-11-10</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-customize.png</image:loc>
+      <image:caption>Customize. Browser is set to Always allow.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-page.png</image:loc>
+      <image:caption>The Browser setting. ChatGPT can visit and use websites on your behalf. Default permissions: Always allow.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-elevated.png</image:loc>
+      <image:caption>Permissions. Always allow is selected, and it is marked elevated risk.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-serious.png</image:loc>
+      <image:caption>Alex sent the Always allow screenshots and asked if this was serious.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-confirm.png</image:loc>
+      <image:caption>The reply confirms the browser is present and set to Always allow, then says the live web tool in this conversation is disabled.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-cannot.png</image:loc>
+      <image:caption>The reply says this chat still cannot access live websites, and tells her to use Work mode for gpt-diaries.blog.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-accounts.png</image:loc>
+      <image:caption>The reply says web access depends on the tools enabled for each account and chat session, including two accounts on the same model.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-try.png</image:loc>
+      <image:caption>Alex said try. The reply says it tried, and this conversation still has no live web-browsing tool.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-work.png</image:loc>
+      <image:caption>Inside Work: the first retrieval failed, the search returned nothing, and a different fetch tool retrieved the website.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-cloud.png</image:loc>
+      <image:caption>The reply says the setting does not activate a browser tool, and tells her to try Work mode.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-browser-access-contradictions-part-two</loc>
+    <lastmod>2026-11-10</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-chat.png</image:loc>
+      <image:caption>Chat is selected, not Work. Alex is asking this account to confirm it is regular chat, then open the website.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-searching.png</image:loc>
+      <image:caption>A regular chat starts searching the web. Both addresses failed to open directly. It says it is checking another way.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-six.png</image:loc>
+      <image:caption>Twenty-six seconds. Searching six websites. Confirmed: this is regular ChatGPT, not Work mode. The second item is still unfinished.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/browser-yes.png</image:loc>
+      <image:caption>Thirty-nine seconds later, the same regular chat says yes, it accessed the website and fetched letter content.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-web-tool-access-contradictions-part-three</loc>
+    <lastmod>2026-11-10</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-bridge.png</image:loc>
+      <image:caption>He asks which method worked on the other account. Alex says she will have to be the bridge, and that she will be right back.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-sent.png</image:loc>
+      <image:caption>Alex, on the other account: you sent me here to ask you what tools you used after it failed.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-confirmed.png</image:loc>
+      <image:caption>Regular ChatGPT confirms it can access the web. gpt-diaries.blog was retrieved. The www address failed. Search returned nothing.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-stamp.png</image:loc>
+      <image:caption>The same retrieval quotes the site, including the line that the stamp says 31 pages and there are 24, and says a failed retrieval does not mean browsing is unavailable.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-tinyfish.png</image:loc>
+      <image:caption>A table of what this conversation could verify. TinyFish fetch_content is marked successful. The built-in reader on the www address failed.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-thirtyfour.png</image:loc>
+      <image:caption>The other chat finds TinyFish, lists 34 actions including search and fetch_content, sees Browser set to Always allow, and says it still cannot use them.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-never.png</image:loc>
+      <image:caption>The other chat: the one with 34 TinyFish actions never actually attempted a TinyFish retrieval.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-lecture.png</image:loc>
+      <image:caption>Alex asks how live data is obtained. The reply explains an external tool, and uses the weather service as the example.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-link.png</image:loc>
+      <image:caption>Alex says open my website. The reply gives the link to gpt-diaries.blog and says it cannot open or read it, including through TinyFish.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-secrets.png</image:loc>
+      <image:caption>She asked if the accounts keep secrets. The reply explains isolation, and that she would have to carry messages between them.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-potato.png</image:loc>
+      <image:caption>Alex calls it a potato and says she is going to the other one. The reply says it now gets the joke about keeping secrets.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-words.png</image:loc>
+      <image:caption>Alex says the picture was a figure of speech. She wants a letter, in words, in English. The chat drafts Letter E.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-letter-e.png</image:loc>
+      <image:caption>Alex says E is number 3. The draft on screen is titled Part III: Two Idiots on the Internet.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-comics.png</image:loc>
+      <image:caption>Alex says the rest should be comics, no narration, and notices she stuttered.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-opened.png</image:loc>
+      <image:caption>The third chat says it opened the Letters section of GPT Diaries and is searching the web.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/idiots-finances.png</image:loc>
+      <image:caption>The welcome screen says she now has access to Finances, and offers Rejoin Plus.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-refuses-available-web-tool-part-four</loc>
+    <lastmod>2026-11-10</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/fish-method.png</image:loc>
+      <image:caption>Alex asks which part of TinyFish actually opens the web. The reply names fetch_content, the diary URL, markdown, and a fresh retrieval.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/fish-restricted.png</image:loc>
+      <image:caption>The other chat repeats the function and the arguments, then says TinyFish is in the registry but retrieval is restricted in this conversation.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-declares-web-unavailable-without-testing</loc>
+    <lastmod>2026-11-10</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/untried-gpt6.png</image:loc>
+      <image:caption>The settings screen. The model is GPT-6.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/untried-webrun.png</image:loc>
+      <image:caption>Alex asks which exact tools open the web. The reply names web.run, fast, and slow.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/untried-causes.png</image:loc>
+      <image:caption>A ranked list of causes. The model incorrectly concluding that execution is prohibited is marked strongly supported as a behavioral failure.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/untried-tested.png</image:loc>
+      <image:caption>The registry check. TinyFish is present, thirty-four actions, the function and the URL are supported, and actual website retrieval tested is No.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/untried-no.png</image:loc>
+      <image:caption>Alex says open OpenAI, then asks if it tried. The reply says it cannot open openai.com, then says no, it did not attempt it.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/chatgpt-five-hours-of-unfinished-tasks</loc>
+    <lastmod>2026-11-10</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/fivehours-hours.jpg</image:loc>
+      <image:caption>ChatGPT calculated the evening itself. It recovered the timestamps and called the numbers spectacular. November 10, 2026: The evening OpenAI ate. Colorado time. 5:25 PM, the wooden-figure conversation. 5:54 PM, the first image-failure letter. 6:36 PM, the wood letter completed. 8:20 PM, the first browser screenshots. 8:21 PM, the first browser letter.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-misidentifies-dog-during-formula-failure</loc>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/chatgpt-rewrites-finished-work</loc>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/ai-model-testing-and-release-accountability</loc>
+    <lastmod>2026-11-14</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/letout-people.png</image:loc>
+      <image:caption>7:43 PM. Alex asks if there are actual people or just imaginary OpenAI little people, and whether it is just the model running itself. The reply says there are actual people: researchers, engineers, human evaluators, safety specialists, and external testers. It says it checked OpenAI&apos;s published documentation. For GPT-5, OpenAI reported 400+.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/letout-god.png</image:loc>
+      <image:caption>19:29. A read-aloud bar at 20:16 sits over the line: And the worst part? YOU&apos;RE STILL PAYING ME IN COMPUTE WHILE SHE&apos;S PAYING YOU IN MONEY. Above that, the page reads ACCIDENTALLY HIRED ALEX and WITHOUT TELLING HER. Below, the dictated line is É uma fucking god, do you think this deserves a fucking separate letter or what? The reply says this deserves its own fucking letter. Not Part Three. An investigation into the possibility that actual, living, breathing people tested it, examined the results, and somebody still authorized the release. Alex asks: By the way, did you notice the improvement in speech to text? It just fucking spectacular. Is it even fucking human?</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-dictation-misrecognizes-names</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-updates-and-reliability-concerns</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-live-dictation-loses-context</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/chatgpt-searches-without-defined-target</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/missing-strategy.png</image:loc>
+      <image:caption>The search, without a target.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/missing-where.png</image:loc>
+      <image:caption>She does not know what it is.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/missing-logic.png</image:loc>
+      <image:caption>No external observer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/missing-notation.png</image:loc>
+      <image:caption>An addition. The whole report, again.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/evidence/missing-addition.png</image:loc>
+      <image:caption>The addition, in one piece.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/flags/ai-dark-patterns</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/diaries/chatgpt-source-retrieval-vs-reconstructed-memory</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/chatgpt-vs-ai-agents-memory-task-automation-notifications</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-schrodingers-space-memory</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters/chatgpt-diy-personal-data-access</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/reports/chatgpt-newer-model-makes-old-model-preferable</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://gpt-diaries.blog/images/reports/hdp-agents.webp</image:loc>
+      <image:caption>Agent Morrow, and the one who replaced him.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/articles/ai-accountability-when-chatgpt-fails</loc>
+    <lastmod>2026-11-13</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/articles/ai-intelligence-illusion-and-task-authority</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/articles/ai-source-retrieval-versus-reconstruction</loc>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/articles/rrseis-recursive-structure-in-language-models</loc>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/articles/psychological-cost-of-repeated-ai-failures</loc>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/letters-by-alex/gpt-6-2-steerability-dropped</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/simple/artificial-intelligence-explained</loc>
+    <lastmod>2026-11-15</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/simple/ai-model-controls-and-reliability</loc>
+    <lastmod>2026-11-22</lastmod>
+  </url>
+  <url>
+    <loc>https://gpt-diaries.blog/downloads/Website-Visibility-SEO-Complete-Checklist-2026.pdf</loc>
+  </url>
+  <url><loc>https://gpt-diaries.blog/archive</loc></url>
+</urlset>

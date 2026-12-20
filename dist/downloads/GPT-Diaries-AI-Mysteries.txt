@@ -1,0 +1,13 @@
+Can AI be possessed?
+GPT Diaries
+https://gpt-diaries.blog/mysteries
+
+No. AI is a product that a company built and sells. It works by guessing which words usually come next.
+
+The explanation is in the plain guide, not on this page.
+
+What AI Actually Is
+https://gpt-diaries.blog/simple/artificial-intelligence-explained
+
+What Controls AI After the Model Is Built?
+https://gpt-diaries.blog/simple/ai-model-controls-and-reliability
