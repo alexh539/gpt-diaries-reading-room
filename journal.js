@@ -29,7 +29,7 @@ import {initReader} from './voice.mjs'
 initReader()
 
 // Keep the article title first when there is no room for a side column.
-const tools=document.querySelector('.reading-tools')
+const tools=document.querySelector('.story.entry .reading-tools')
 if(tools){
  const entry=tools.parentElement,body=entry.firstElementChild
  const wide=matchMedia('(min-width: 64rem)')
