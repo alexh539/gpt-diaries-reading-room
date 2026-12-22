@@ -62,16 +62,6 @@ export function initReader(){
  tools.append(actions)
  const buttons=[...actions.querySelectorAll('button')]
  buttons[3].hidden=!story.querySelector('aside')
- // Give each text passage its own control, including passages within disclosures.
- for(const part of story.querySelectorAll('p,li,h1,h2,h3,h4,h5,h6,pre,blockquote,td,th,figcaption,dt,dd,summary')){
-  if(part.closest('header,footer,nav,.crumbs,.reading-tools,.counter,.sr-only,[hidden],.hidden,[aria-hidden="true"]'))continue
-  if(part.querySelector('p,li,pre,blockquote,table,dl'))continue
-  if(!readableText(part))continue
-  const button=document.createElement('button')
-  button.type='button';button.className='read-passage';button.textContent='Read this part'
-  button.setAttribute('aria-label','Read this part: '+readableText(part).slice(0,100))
-  button.readTarget=part;part.append(button);buttons.push(button)
- }
  const panel=document.createElement('div')
  panel.className='narration'
  panel.innerHTML='<details class="voice-settings"><summary>Voice &amp; speed</summary><div class="preferences"><label>Voice<select aria-label="Narration voice"></select></label><label>Speed<select aria-label="Reading speed"><option>0.85</option><option>0.95</option><option>1</option><option>1.08</option><option>1.2</option><option>1.3</option></select></label><button type="button">Preview voice</button></div></details><button type="button" hidden>Pause</button><button type="button" hidden>Stop</button><small role="status"></small>'
@@ -166,7 +156,6 @@ export function initReader(){
   b.addEventListener('pointerdown',remember)
   b.onclick=e=>{
    e.preventDefault();e.stopPropagation()
-   if(b.readTarget)return start(readableText(b.readTarget))
    if(b.dataset.read==='notes')return start([...story.querySelectorAll('aside')].map(readableText).join('\n'))
    if(b.dataset.read==='selection'||b.dataset.read==='from'){
     if(!selection)return finish('Select text in the document first.')
